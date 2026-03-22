@@ -4,7 +4,7 @@
 ## 使用方法
 ### 1.gitクローンする 
 ```bash
-$ git clone https://github.com/HarukiInoue1/ts-practice.git
+$ git clone git@github.com:Haruino/ts-paractice.git
 ```
 
 ### 2.全パッケージをインストール
